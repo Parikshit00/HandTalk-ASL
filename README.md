@@ -99,5 +99,5 @@ python3 classify_webcam.py
 ```
 Your hand must be inside the rectangle. Keep position to write word and if you need to delete or give spaces hold `del` and `space` hand sign position.
 
-
-                        
+## Note
+The webcam demo (classify_webcam.py) is adapted from loicmarie/sign-language-alphabet-recognizer (MIT License).
